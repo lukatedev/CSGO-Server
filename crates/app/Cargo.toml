@@ -23,7 +23,7 @@ slint = { version = "1.18.1", default-features = false, features = [
     "software-renderer-systemfonts",
     "system-tray",
 ] }
-rfd = "0.17"
+rfd = "0.18"
 arboard = { version = "3", default-features = false, features = ["wayland-data-control"] }
 
 [dev-dependencies]
